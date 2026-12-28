@@ -1,4 +1,4 @@
-# Friction Hunter — local MVP
+# Friction Hunter
 
 A Next.js / React application for evidence-first customer experience investigations. It includes a clearly labeled sample workspace, real bounded public HTML scans, comparison across sites and device request profiles, findings, history, report/CSV/JSON exports, provider settings, and a local aggregate CSV preview.
 
@@ -32,12 +32,6 @@ The app sends bounded public HTML metadata to the selected provider only when se
 - Comparison of observed source-level metrics, asynchronous local job state, cancellation between requests, history, editable finding statuses, Markdown/CSV/JSON exports.
 - Three server-side AI adapters; rules-only works with no API credentials. CSV preview in the browser, not analytics correlation.
 - Real website scans require outbound network access. A failed request is marked blocked, not filled with sample findings.
-
-## Not implemented yet
-
-Full interactive browser-agent navigation, screenshots/replays, verified customer task completion, robust multi-user authentication/tenant separation, production job queue, live GA4/GSC/Clarity/PostHog/Shopify OAuth connectors and behavioral-data correlation. The planned providers are displayed as planned; placeholder Google client credentials are not used yet. Do not publicly deploy this local single-user build. For browser support, a secure isolated Playwright worker and egress controls are the next milestone.
-
-Local audit history is stored in `data/audits/`. Job execution is in-process; avoid serverless deployment. Server restart while running can leave unfinished jobs; cancel them before re-running. The source scanner is conservative and may not inspect sites that require JavaScript or authentication. It must not be interpreted as a complete UX audit.
 
 ## Checks
 
